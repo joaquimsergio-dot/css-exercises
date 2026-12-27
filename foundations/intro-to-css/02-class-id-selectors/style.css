@@ -1,1 +1,20 @@
-/* Add CSS Styling */
+.p{
+    background-color: pink;
+    font-family: Verdana, sans-serif;
+
+}
+.p.cooler{
+    background-color: pink;
+     font-family: Verdana, sans-serif;
+     font-size: 24px;
+}
+#one{
+    color: blue;
+    font-size: 38px;
+}
+
+#another{
+    background-color: limegreen;
+    font-weight: bold;
+    font-size: 24px;
+}
